@@ -23,8 +23,46 @@ Mendix 客户端有一个垃圾收集器。此垃圾收集器将通过删除不�
 # 自定义组件开发所涉及的实体案例讲解
 ## 创建
 ### 后端创建
-
+[[/images/create_be.png|ttt]]
 ### 前端创建
+```js
+mx.data.create({
+    entity: "MyFirstModule.Cat",
+    callback: function(obj) {
+        console.log("Object created on server");
+    },
+    error: function(e) {
+        console.error("Could not commit object:", e);
+    }
+});
+```
 ## 修改
 ## 提交
+### 前端提交
+```js
+mx.data.commit({
+    mxobj: obj,
+    callback: function() {
+        console.log("Object committed");
+    },
+    error: function(e) {
+        console.error("Could not commit object:", e);
+    }
+});
+```
 ## 回滚
+## 删除
+### 后端删除
+[[/images/del_be.png|ttt]]
+### 前端删除
+```js
+mx.data.remove({
+    guid: "123456",
+    callback: function() {
+        console.log("Object removed");
+    },
+    error: function(e) {
+        console.error("Could not remove object:", e);
+    }
+});
+```
