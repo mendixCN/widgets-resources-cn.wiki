@@ -10,10 +10,10 @@
 
 # 生命周期
 
-[[/images/concept_change.png|ttt]]
-[[/images/concept_commit.png|ttt]]
-[[/images/concept_del.png|ttt]]
-[[/images/concept_reset.png|ttt]]
+![xx](https://raw.githubusercontent.com/wiki/mendixCN/widgets-resources-cn/images/concept_change.png)
+![xx](https://raw.githubusercontent.com/wiki/mendixCN/widgets-resources-cn/images/concept_commit.png)
+![xx](https://raw.githubusercontent.com/wiki/mendixCN/widgets-resources-cn/images/concept_del.png)
+![xx](https://raw.githubusercontent.com/wiki/mendixCN/widgets-resources-cn/images/concept_reset.png)
 
 ## 简介
 
@@ -32,7 +32,7 @@
 
 #### XAS 请求
 
-[[/images/xas_req.png|ttt]]
+![xx](https://raw.githubusercontent.com/wiki/mendixCN/widgets-resources-cn/images/xas_req.png)
 [来源](https://www.mendix.com/blog/the-art-of-state-part-1-introduction-to-the-client-state/)
 
 在上面你会看到一个典型的 xas 请求。让我们来看看每个字段：
@@ -45,7 +45,7 @@
 #### XAS 响应
 
 通过 在网络 请求详细信息视图中选择预览选项卡 来检查响应
-[[/images/xas_res.png|ttt]]
+![xx](https://raw.githubusercontent.com/wiki/mendixCN/widgets-resources-cn/images/xas_res.png)
 在上面你会看到一个典型的 xas 反应。该 actionResult 字段与操作本身直接相关，但其他字段与客户端状态相关。
 
 每次调用 之后 xas，运行时响应都会保留有关请求期间发生的事情的信息，例如创建或删除了哪些对象。运行时在给客户端的每个响应中传达它们，因此客户端将这些更改应用于其状态。
@@ -96,7 +96,7 @@ Mendix 客户端有一个垃圾收集器。此垃圾收集器将通过删除不�
 
 ### 后端创建
 
-[[/images/create_be.png|ttt]]
+![xx](https://raw.githubusercontent.com/wiki/mendixCN/widgets-resources-cn/images/create_be.png)
 
 ### 前端创建
 
@@ -136,7 +136,7 @@ mx.data.commit({
 
 ### 后端删除
 
-[[/images/del_be.png|ttt]]
+![xx](https://raw.githubusercontent.com/wiki/mendixCN/widgets-resources-cn/images/del_be.png)
 
 ### 前端删除
 
