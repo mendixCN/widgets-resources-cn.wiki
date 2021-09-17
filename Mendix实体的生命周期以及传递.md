@@ -1,5 +1,5 @@
 # 什么是实体
-
+![xx](https://github.com/mendixCN/widgets-resources-cn/wiki/)
 实体通常代表一类现实世界的对象，例如客户、发票、CD 等。实体的实例称为对象。
 
 # 实体种类
