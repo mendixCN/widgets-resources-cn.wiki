@@ -30,6 +30,15 @@ require(["https://ajax.googleapis.com/ajax/libs/d3js/7.0.0/d3.min.js"], function
 # 加载样式
 新建一个样式文件 `index.scss`
 [参考](https://github.com/mendixCN/widgets-resources-cn/blob/4439ec5d3aec2b2244678fa0cd4058aa0ecee7c2/packages/pluggableWidgets/ant-table-web/src/components/TableWrapper.tsx#L5)
+
+# 样式隔离
+```ts
+@import "../../node_modules/antd/dist/antd";
+.ant-table-web {
+    @import "./Table.scss";
+    @import "./virtual-table";
+}
+```
 ## 外部
 [参考](https://github.com/mendixCN/widgets-resources-cn/blob/4439ec5d3aec2b2244678fa0cd4058aa0ecee7c2/packages/pluggableWidgets/ant-table-web/src/ui/index.scss#L1)
 ## 内部
